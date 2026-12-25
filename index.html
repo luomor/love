@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
 <title>做我女朋友好不好</title>
@@ -42,13 +42,13 @@
 					<li class="li_oy_benefit"></li>
 				</ul>
 			</div>
-			<ul id="ul_oy_btn">
-				<li onclick="oy_go_next()">Yes&nbsp;&nbsp;❤</li>
-				<li onclick="oy_show_benefit()">No&nbsp;&nbsp;✖</li>
-			</ul>
+			<div id="ul_oy_btn">
+				<button type="button" class="oy_btn oy_btn_primary" onclick="oy_go_next()">Yes&nbsp;&nbsp;❤</button>
+				<button type="button" class="oy_btn oy_btn_secondary" onclick="oy_show_benefit()">No&nbsp;&nbsp;✖</button>
+			</div>
 			<div id="div_oy_note" onclick="oy_hide_note()">
 				<img src="images/emoji_kelian.jpg" alt=""><br>请告诉我Yes！
-				<div id="div_oy_note_close">✖</div>
+				<button type="button" id="div_oy_note_close" aria-label="关闭提示">✖</button>
 			</div>
 			<div id="div_oy_yes">
 				<img src="images/emoji_bixin.jpg" alt=""><br>太好了！哈哈~
@@ -65,17 +65,17 @@
 	</div>
 	<div id="div_btn_container">
 		<div id="div_btn_inner">
-			<div class="div_music_tips"></div>
-			<div class="div_btn" id="div_music" onclick="music_switch()">
+			<div class="div_music_tips" aria-live="polite"></div>
+			<button type="button" class="div_btn" id="div_music" aria-label="播放或暂停音乐" onclick="music_switch()">
 				<!-- 音乐按钮部分 -->
-				<img id="img_music" src="images/music_note_big.png" style="-webkit-animation:music_play_rotate 1s linear infinite">
+				<img id="img_music" src="images/music_note_big.png" alt="" style="-webkit-animation:music_play_rotate 1s linear infinite">
 				<!-- 您的浏览器不支持播放音乐 -->
 				<audio id="audio_music" autoplay="autoplay" loop="loop"><source type="audio/mpeg"/></audio>
-			</div>
-			<div class="div_record_tips"></div>
-			<div class="div_btn" id="div_record" onclick="record_switch()">
+			</button>
+			<div class="div_record_tips" aria-live="polite"></div>
+			<button type="button" class="div_btn" id="div_record" aria-label="播放或暂停录音" onclick="record_switch()">
 				<audio id="audio_record" loop="loop"><source type="audio/mpeg"/></audio>
-			</div>
+			</button>
 		</div>
 	</div>
 </div>
